@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=27&duration=3000&pause=1000&color=F7B801&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Youssra+Abouelmawahib;Machine+Learning+%7C+Deep+Learning+%7C+Optimization" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=27&duration=3000&pause=1000&color=F7B801&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Youssra+Abouelmawahib;Deep+Learning+%7C+Sequence+Models+%7C+AI+for+Biology" alt="Typing SVG" />
 
 *M2 Data Science (research track) @ Nantes Université – Polytech Nantes*
 
@@ -15,20 +15,38 @@
 
 ## About me
 
-I'm an M2 Data Science student interested in **machine learning, generative AI, sequence models and optimization**. I like going beyond running a model: understanding why it works, where it fails, and how it behaves under careful experiments.
+I work on **sequence models** — transformers trained to predict what comes next, or what was hidden. Most of my projects so far have been about user behaviour. I'm now moving that same toolkit toward **biological sequences**, where the hidden token is an amino acid and the question is what a protein does.
 
-Background: engineering degree in Information Systems & Big Data (ENSA Berrechid) · MITx MicroMasters in Statistics and Data Science · ML engineering internship at UM6P (LLM serving) · 18 months as a data analyst.
+What I care about is not running a model but testing it honestly: choosing the right baseline, finding where the evaluation flatters the result, and understanding where the model fails.
 
-🎯 **Looking for a 6-month ML research internship starting in 2027.**
+Background: engineering degree in Information Systems & Big Data (ENSA Berrechid) · MITx MicroMasters in Statistics and Data Science · ML engineering internship at UM6P (LLM serving) · 18 months as a data analyst · Climate Change AI Summer School 2024.
+
+🎯 **Looking for a 6-month research internship from March 2027 — machine learning for biology, drug discovery, or AI for science.**
 
 ---
 
 ## Projects
 
+### 🧬 Protein Thermostability from ESM-2 Embeddings — *in progress*
+Predicting protein melting temperature from sequence with a frozen protein language model, and measuring how much apparent accuracy comes from **homology leakage**.
+
+- Same data, same model, two splits: random versus held-out similarity clusters.
+- The gap between them is how much of the score was recognition rather than generalisation.
+- Includes a masked-residue scan: ESM-2's own training objective, read as a prior over sequences.
+
+`PyTorch` `ESM-2` `Protein Language Models` `Evaluation Design`
+
 ### 🔁 Transformer-Based Sequential Recommendation — *in progress*
 Implementing SASRec and BERT4Rec in PyTorch for next-item prediction on MovieLens-1M, compared with GRU4Rec and popularity baselines (HR@10, NDCG@10).
 
-`PyTorch` `Transformers` `Recommender Systems`
+BERT4Rec is trained by masking items in a sequence and predicting them — the same objective that protein language models use on amino acids. This project is where that intuition came from.
+
+`PyTorch` `Transformers` `Masked Modeling` `Recommender Systems`
+
+### 🔎 Two-Tower Hybrid Recommender for Cold-Start Items — *in progress*
+Two-tower retrieval combining collaborative signals with transformer item embeddings, plus a cross-encoder re-ranking stage, evaluated against matrix factorization on items the model has never seen.
+
+`PyTorch` `Sentence-Transformers` `FAISS` `Retrieval`
 
 ### 🔬 VISAtlas — Research Paper Reproduction
 Reproduced **VISAtlas**, a system that uses neural image embeddings to search large visualization collections.
@@ -38,11 +56,6 @@ Reproduced **VISAtlas**, a system that uses neural image embeddings to search la
 
 `Python` `CNN Embeddings` `Representation Learning`
 
-### ✍️ MNIST Digit Classification
-Neural network for handwritten digit classification in PyTorch: my first end-to-end deep learning project.
-
-`PyTorch` `CNNs`
-
 ---
 
 ## Toolkit
@@ -51,6 +64,7 @@ Neural network for handwritten digit classification in PyTorch: my first end-to-
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -60,7 +74,7 @@ Neural network for handwritten digit classification in PyTorch: my first end-to-
 
 </div>
 
-**Currently learning:** transformers · generative models (GANs, diffusion, flow matching) · graph neural networks
+**Currently learning:** protein language models (ESM) · structure prediction and co-folding (AlphaFold 3) · generative models for design — diffusion, normalizing flows, flow matching · graph neural networks
 
 ---
 
