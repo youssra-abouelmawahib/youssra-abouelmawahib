@@ -21,17 +21,17 @@ What I care about is not running a model but testing it honestly: choosing the r
 
 Background: engineering degree in Information Systems & Big Data (ENSA Berrechid) · MITx MicroMasters in Statistics and Data Science · ML engineering internship at UM6P (LLM serving) · 18 months as a data analyst · Climate Change AI Summer School 2024.
 
-🎯 **Looking for a 6-month research internship from March 2027 — machine learning for biology, drug discovery, or AI for science.**
+🎯 **Looking for a 6-month research internship from February 2027 — machine learning for biology, drug discovery, or AI for science.**
 
 ---
 
 ## Projects
 
-### 🧬 Protein Thermostability from ESM-2 Embeddings — *in progress*
+### 🧬 [Protein Thermostability from ESM-2 Embeddings](https://github.com/youssra-abouelmawahib/esm2-thermostability)
 Predicting protein melting temperature from sequence with a frozen protein language model, and measuring how much apparent accuracy comes from **homology leakage**.
 
-- Same data, same model, two splits: random versus held-out similarity clusters.
-- The gap between them is how much of the score was recognition rather than generalisation.
+- Same data, same model, two splits: random versus held-out similarity clusters. Spearman fell from **0.412 to 0.360**.
+- The gap is smaller than I expected, and the cluster-size distribution explains why — which turns it into a testable prediction for the full dataset.
 - Includes a masked-residue scan: ESM-2's own training objective, read as a prior over sequences.
 
 `PyTorch` `ESM-2` `Protein Language Models` `Evaluation Design`
